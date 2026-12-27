@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Mate | Study Planner</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/ايقونة الموقع.png">
+
+</head>
+
+<body>
+    <header class="topbar">
+
+        <a class="logo" href="index.html">
+            <img src="images/ايقونة الموقع.png" alt="Campus Mate Logo" class="logo-icon">
+            Campus Mate
+
+            <nav class="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+                <a href="tasks.html"><i class="fa-solid fa-list-check"></i> My Tasks</a>
+                <a class="active" href="planner.html"><i class="fa-solid fa-calendar-days"></i> Study Planner</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+
+    </header>
+
+    <main class="page">
+        <section class="page-intro">
+            <p class="eyebrow">MAKE TIME FOR WHAT MATTERS</p>
+            <h1>Study Planner</h1>
+            <p class="muted">Focus on one thing at a time. You've got this!</p>
+        </section>
+
+        <section class="planner-grid">
+            <article class="panel timer-panel">
+                <p class="eyebrow">POMODORO TIMER</p>
+                <h2>Focus session</h2>
+                <p class="muted small">A 25-minute session to help you concentrate.</p>
+                <div class="timer-circle">
+                    <span id="timerDisplay">25:00</span>
+                </div>
+                <div class="timer-actions">
+                    <button class="button" id="startTimer" type="button">Start</button>
+                    <button class="button button-light" id="pauseTimer" type="button">Pause</button>
+                    <button class="button button-light" id="resetTimer" type="button">Reset</button>
+                </div>
+                <p id="timerMessage" class="muted small" aria-live="polite">Ready when you are.</p>
+            </article>
+
+            <article class="panel tips-panel">
+                <p class="eyebrow">STUDY SMARTER</p>
+                <h2>Today's reminders</h2>
+                <div class="reminder"><span>01</span>
+                    <p><strong>Choose one goal</strong><br><small class="muted">Decide what you want to finish.</small>
+                    </p>
+                </div>
+                <div class="reminder"><span>02</span>
+                    <p><strong>Remove distractions</strong><br><small class="muted">Give your attention to one
+                            task.</small></p>
+                </div>
+                <div class="reminder"><span>03</span>
+                    <p><strong>Take a short break</strong><br><small class="muted">Rest helps you stay
+                            consistent.</small></p>
+                </div>
+                <div class="session-count"><strong id="plannerSessions">0</strong><span class="muted">completed focus
+                        sessions</span></div>
+            </article>
+        </section>
+    </main>
+    <footer class="footer">Focus on progress, not perfection · Campus Mate</footer>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

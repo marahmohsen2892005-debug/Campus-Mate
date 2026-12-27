@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Mate | Dashboard</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/ايقونة الموقع.png">
+
+</head>
+
+<body>
+    <header class="topbar">
+
+        <a class="logo" href="index.html">
+            <img src="images/ايقونة الموقع.png" alt="Campus Mate Logo" class="logo-icon">
+            Campus Mate
+            <nav class="nav-links">
+                <a class="active" href="index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+                <a href="tasks.html"><i class="fa-solid fa-list-check"> </i> My Tasks </a>
+                <a href="planner.html"><i class="fa-solid fa-calendar-days"></i> Study Planner</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <main class="page">
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">YOUR SMART UNIVERSITY COMPANION</p>
+                <h1>Welcome back, Student! 👋</h1>
+                <p class="muted">A little progress each day adds up to big results.</p>
+            </div>
+            <a class="button" href="tasks.html">＋ Add a task</a>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <span class="stat-icon blue">▣</span>
+                <p class="muted">Total tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon green">✓</span>
+                <p class="muted">Completed tasks</p>
+                <h2 id="completedTasks">0</h2>
+            </article>
+            <article class="stat-card">
+                <span class="stat-icon purple">◷</span>
+                <p class="muted">Study sessions today</p>
+                <h2 id="studySessions">0</h2>
+            </article>
+        </section>
+
+        <section class="content-grid">
+            <article class="panel">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">OVERVIEW</p>
+                        <h2>Task progress</h2>
+                    </div>
+                    <a class="text-link" href="tasks.html">View tasks →</a>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-caption">
+                    <strong id="progressPercent">0%</strong>
+                    <span class="muted">of your tasks completed</span>
+                </div>
+                <p id="progressMessage" class="muted small">Add your first task to get started.</p>
+            </article>
+
+            <article class="panel">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">QUICK ACCESS</p>
+                        <h2>Plan your day</h2>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <a href="tasks.html" class="quick-link"><span>＋</span>
+                        <div><strong>Manage tasks</strong><small class="muted">Organize your assignments</small></div>
+                        <b>→</b>
+                    </a>
+                    <a href="planner.html" class="quick-link"><span>◷</span>
+                        <div><strong>Focus timer</strong><small class="muted">Start a focused study session</small>
+                        </div><b>→</b>
+                    </a>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer class="footer">Made for better study days · Campus Mate</footer>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

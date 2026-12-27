@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Mate | My Tasks</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/ايقونة الموقع.png">
+
+</head>
+
+<body>
+    <header class="topbar">
+
+        <a class="logo" href="index.html">
+            <img src="images/ايقونة الموقع.png" alt="Campus Mate Logo" class="logo-icon">
+            Campus Mate
+            <nav class="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+                <a class="active" href="tasks.html"><i class="fa-solid fa-list-check"></i> My Tasks</a>
+                <a href="planner.html"><i class="fa-solid fa-calendar-days"></i> Study Planner</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+
+    </header>
+
+    <main class="page">
+        <section class="page-intro">
+            <p class="eyebrow">STAY ORGANIZED</p>
+            <h1>My Tasks</h1>
+            <p class="muted">Write it down, take it one step at a time, and get it done.</p>
+        </section>
+
+        <section class="panel task-panel">
+            <h2>Add a new task</h2>
+            <form id="taskForm" class="task-form">
+                <label for="taskInput">Task name</label>
+                <div class="form-row">
+                    <input id="taskInput" type="text" placeholder="e.g. Review JavaScript lesson" maxlength="90"
+                        required>
+                    <button class="button" type="submit">Add task</button>
+                </div>
+            </form>
+            <div class="task-toolbar">
+                <h2>Your list</h2>
+                <span id="taskCount" class="muted small">0 tasks</span>
+            </div>
+            <ul id="taskList" class="task-list"></ul>
+            <p id="emptyState" class="empty-state">No tasks yet. Add your first task above!</p>
+        </section>
+    </main>
+    <footer class="footer">Small steps make a big difference · Campus Mate</footer>
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>
